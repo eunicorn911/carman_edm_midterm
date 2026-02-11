@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation Toggle -->
+    <button id="menuBtn" aria-label="Toggle navigation">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <nav id="sidebar" aria-label="Main navigation">
+        <div class="nav-header">
+            <span class="nav-title">Navigation</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link">
+                <span class="nav-number">01</span>
+                <span class="nav-text">Home</span>
+            </a>
+            <a href="#about" class="nav-link">
+                <span class="nav-number">02</span>
+                <span class="nav-text">About</span>
+            </a>
+            <a href="#projects" class="nav-link">
+                <span class="nav-number">03</span>
+                <span class="nav-text">Projects</span>
+            </a>
+            <a href="#video" class="nav-link">
+                <span class="nav-number">04</span>
+                <span class="nav-text">Showcase</span>
+            </a>
+            <a href="#skills" class="nav-link">
+                <span class="nav-number">05</span>
+                <span class="nav-text">Expertise</span>
+            </a>
+            <a href="#contact" class="nav-link">
+                <span class="nav-number">06</span>
+                <span class="nav-text">Contact</span>
+            </a>
+        </div>
+        <div class="nav-footer">
+            <p>Available for opportunities</p>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-label">Welcome to my EDP Midterm Project</div>
+            <h1 class="hero-title">
+                <span class="title-line">Submitted by</span>
+                <span class="title-line">Eunilyn Carman</span>
+            </h1>
+            <p class="hero-subtitle">Event-driven interfaces that respond, adapt, and inspire</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">View Work</a>
+                <a href="#contact" class="btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead-text">As a 3rd Year IT Student, I specialize in creating interactive web experiences through thoughtful implementation of JavaScript event-driven logic and modern design principles.</p>
+                    <p>With a focus on user-centric architecture and performant code, I build interfaces that are both beautiful and technically sound. For me, every project is an opportunity to push the boundaries of frontend development while maintaining
+                        the technical excellence expected of a future industry professional.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">94%</div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <img src="/home/clab2-c19/Downloads/ec.jpg" class="profile-img">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-view">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-description">A modern shopping experience with real-time inventory and seamless checkout</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-view">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Portfolio Dashboard</h3>
+                        <p class="project-description">Interactive data visualization for investment tracking and analysis</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">D3.js</span>
+                            <span class="tag">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <span class="project-view">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Creative Agency Site</h3>
+                        <p class="project-description">Award-winning website featuring smooth animations and bold typography</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">GSAP</span>
+                            <span class="tag">WebGL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Featured Video</h2>
+            </div>
+            <div class="video-container">
+                <video id="featureVideo" muted controls playsinline>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <p class="video-caption">Featured project walkthrough showcasing interactive elements and responsive design</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Skills</h2>
+            </div>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <h3 class="category-title">Frontend Development</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React / Vue</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Design & UX</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Responsive Design</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Animation</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-category">
+                    <h3 class="category-title">Technical Skills</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Event Handling</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 93%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Performance Optimization</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 87%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">API Integration</span>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--skill-percent: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Let's Connect</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-lead">Want to contact me?</p>
+                    <p class="contact-text">I'm always interested in hearing about new opportunities and creative challenges.</p>
+                    <div class="contact-details">
+                        <a href="mailto:sample@email.com" class="contact-link">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">eunilyncarman@gmail.com</span>
+                        </a>
+                        <div class="contact-item">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Pob. Norte Clarin, Bohol</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Facebook</span>
+                            <span class="contact-value">Eunilyn Carman</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" onsubmit="return false;">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Portfolio. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#hero">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
